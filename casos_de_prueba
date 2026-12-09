@@ -1,0 +1,15 @@
+Casos de prueba DetailService
+
+1. Usuario no encontrado
+->El metodo lance UserNameNoFoundException
+->Resueltado de retorno:Optional.empty().
+
+2. Usuario encontrado (simular un usuario existente)
+->El userDetail retornado tenga el mismo email y contraseña
+->Rol del usuario se haya mapeado correctamente
+->ROLE_ADMIN
+
+---------------------------------------------------
+
+//primero se guarda contraseña hashada.
+-> CARLOS123 -> sahaoohjiowjhfohowejncjdjdjd
