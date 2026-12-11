@@ -1,8 +1,9 @@
-package com.backend.estudiantes.config;
+package com.backend.estudiantes.controller;
 
 import com.backend.estudiantes.dto.LoginRequest;
 import com.backend.estudiantes.model.Usuario;
 import com.backend.estudiantes.service.AuthService;
+
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -23,6 +24,10 @@ public class AuthController {
     //endpoint del login
     @PostMapping("login")
     public ResponseEntity<?> login(@Valid @RequestBody LoginRequest request) {
+        System.out.println("EMAIL RECIBIDO: " + request.getEmail());
+        System.out.println("PASSWORD RECIBIDO: " +
+                (request.getPassword() == null ? "NULL" : "RECIBIDA"));
+
         try{
             Usuario usuario = authService.authenticate(request.getEmail(), request.getPassword());
             return ResponseEntity.ok(Map.of(
