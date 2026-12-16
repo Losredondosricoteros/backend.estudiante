@@ -1,8 +1,20 @@
 Casos de prueba DetailService
 
+-> secret key -> texto
+-> texto lo vamos a convertir a binario
+
+"La criptografía en Spring boot con JWT se utiliza para asegurar la autenticación
+de usuarios an aplicaciones web.
+Spring Security facilita la implementación de JWT permitiendo la creación y validación
+de tokens para proteger rutas, recursos, etc.
+JWT se genera tras autenticación y se utilizan las solicitudes posteriores para identificar
+al usuario sin necesidad de mantener sesiones persistentes en el servidor."
+"La criptografía firma el token JWT -> se firma con una clave secreta para garantizar su
+integridad utilizando algoritmos como: HMAC - RSA"
+
 1. Usuario no encontrado
-->El metodo lance UserNameNoFoundException
-->Resueltado de retorno:Optional.empty().
+->El método lance UserNameNoFoundException
+->Resultado de retorno:Optional.empty().
 
 2. Usuario encontrado (simular un usuario existente)
 ->El userDetail retornado tenga el mismo email y contraseña
