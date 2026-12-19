@@ -15,7 +15,6 @@ public class AuthService {
     @Autowired
     private PasswordEncoder passwordEncoder;
 
-
     public Usuario authenticate(String email, String password) {
         Usuario usuario =  usuarioRepository.findByEmail(email).
                 orElseThrow(() -> new RuntimeException("Usuario no encontrado"));

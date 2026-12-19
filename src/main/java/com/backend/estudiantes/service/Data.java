@@ -1,7 +1,5 @@
 package com.backend.estudiantes.service;
 
-import com.backend.estudiantes.model.Role;
-import com.backend.estudiantes.model.Usuario;
 import com.backend.estudiantes.repository.UsuarioRepository;
 import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Autowired;

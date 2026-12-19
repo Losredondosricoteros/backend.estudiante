@@ -1,6 +1,5 @@
 package com.backend.estudiantes.dto;
 
-
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 
@@ -12,7 +11,6 @@ public class LoginRequest {
     private String email;
     @NotBlank(message ="La contraseña es obligatorio")
     private String password;
-
 
     public String getEmail() {
         return email;

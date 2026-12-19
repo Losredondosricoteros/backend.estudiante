@@ -1,6 +1,5 @@
 package com.backend.estudiantes.service;
 
-import com.backend.estudiantes.model.Usuario;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.io.Decoders;
