@@ -74,7 +74,7 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter{
 
                     SecurityContextHolder.getContext().setAuthentication(authToken);
 
-                    log.info("User logeado: {} - Ruta: {}", userEmail, request.getRequestURI());
+                    log.info("User logueado: {} - Ruta: {}", userEmail, request.getRequestURI());
 
 
                 } else {

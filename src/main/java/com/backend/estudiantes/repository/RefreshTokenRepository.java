@@ -12,7 +12,7 @@ import java.util.Optional;
 @Repository
 public interface RefreshTokenRepository extends JpaRepository<RefreshToken, Long> {
 
-    Optional<RefreshToken> findById(String token); // verifica si el token enviado coincide con el de la base de datos
+    Optional<RefreshToken> findByToken(String token); // verifica si el token enviado coincide con el de la base de datos
 
     Optional<RefreshToken> findByUsuario(Usuario usuario); // verifica que el token este asociado a un usuario.
 
@@ -22,5 +22,5 @@ public interface RefreshTokenRepository extends JpaRepository<RefreshToken, Long
 
     @Modifying
     @Query("DELETE FROM RefreshToken rt WHERE rt.expiryDate < CURRENT TIMESTAMP ") // Eliminar todos los tokens expirados.
-    void deleteExpiredToken();
+    void deleteExpiredTokens();
 }

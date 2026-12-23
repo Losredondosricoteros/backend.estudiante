@@ -45,7 +45,7 @@ public class Usuario implements UserDetails {
     private boolean activo = true;
 
     //Devolver los permisos del usuario basado en roles.
-    //ESTUDIANTE - INSTRUCTOR - ADMIN}
+    //ESTUDIANTE - INSTRUCTOR - ADMIN
     //ROLE_ESTUDIANTE
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
@@ -57,7 +57,7 @@ public class Usuario implements UserDetails {
         return password;
     }
 
-    //email -> username ( para que spring security pueda entender)
+    //email -> username (para que spring security pueda entender)
     @Override
     public String getUsername() {
         return email;

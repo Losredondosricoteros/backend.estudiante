@@ -6,9 +6,12 @@ import java.util.Map;
 
 public class AuthResponseBuilder {
 
-    public static Map<String, Object> buildAuthResponse (String token, Usuario usuario) {
+    public static Map<String, Object> buildAuthResponse (String token,String refreshToken, Usuario usuario) {
         Map<String, Object> response = new HashMap<>();
         response.put("token", token);
+        response.put("refreshToken", refreshToken);
+        response.put("tokenType", "Bearer");
+        response.put("expiresIn", 3600);
         response.put("usuario", buildUsuarioResponse(usuario));
         return response;
 
